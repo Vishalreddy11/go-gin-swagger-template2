@@ -11,29 +11,12 @@ It demonstrates an enterprise-style **User Profile Service** that you can fork a
 - **In-memory storage** (no database, easy to start)
 - Clean folder structure for **enterprise-grade projects**
 - Ready-to-use **Dockerfile**
-
----
-
-## 📂 Project Structure
-```
-go-gin-swagger-template/
-├── api/docs/             # Swagger docs (generated, gitignored)
-├── cmd/server/main.go    # Entrypoint
-├── internal/
-│   ├── handlers/         # HTTP handlers
-│   ├── models/           # Data models
-│   └── routes/           # Route registration
-├── Dockerfile
-├── go.mod
-├── go.sum
-└── README.md
-```
+- **Postgres Support**: if environment variables db_host, db_user, db_pass, and db_name are set and a connection is successful, data will be stored in postgres
 
 ---
 
 ## 🛠️ Prerequisites
 - Go 1.23+
-- Docker (For container builds)
 
 Install Swagger tool:
 ```bash
